@@ -1,6 +1,6 @@
 # Local storage
 
-Bulk local inputs live under `D:\projects\indus_valley_script` on this workstation. The working Git checkout remains at `C:\Users\sandh\OneDrive\Projects\indus_valley_script`. Directory junctions and file links connect the historical paths to their D: copies. Existing relative paths, source locators and frozen manifests retain their meaning.
+Bulk local inputs live under `D:\projects\indus_valley_script` on this workstation, outside the working Git checkout. Directory junctions and file links connect the historical paths to their D: copies. Existing relative paths, source locators and frozen manifests retain their meaning.
 
 The storage root contains `data/raw/`, `data/lipi/`, `data/mayig/`, `data/indus_website/`, `data/normalized/`, `data/six-hour/`, downloaded literature, scratch files and large ignored outputs. The migration manifest at `D:\projects\indus_valley_script\migration-2026-10-24.json` lists each moved file with its byte count and SHA-256. Its verification file records the check before the C: copies were removed. The release package moved from `experiments/` to `maintenance/` on 28 October, and its D: copies followed on 29 October; `relocation-2026-10-29.json` in the storage root lists the old and new physical path and hash of each linked file. Tracked research records and code remain in the checkout.
 
