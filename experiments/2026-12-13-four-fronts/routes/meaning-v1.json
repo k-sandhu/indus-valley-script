@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "task": "meaning-map",
+  "synthetic": false,
+  "provenance": [
+    {
+      "path": "bench/common.py",
+      "sha256": "411988b32d20a2acd8daaf1633eccfe9cfa2b2ffbafb9bf1a7f18493d8a7e41a"
+    },
+    {
+      "path": "bench/__main__.py",
+      "sha256": "1df901f95ddbe76ebbc56868a640eccfac89addb568e74ade74e4fec1c2de11a"
+    },
+    {
+      "path": "bench/meaning_map.py",
+      "sha256": "1a28e10e956b794c7a5a9eb33aea1c45e4d4107e15201fdfbc6661233aa73b29"
+    },
+    {
+      "path": "experiments/2026-10-12-conjecture-shots/shot-b-reading/confirm.py",
+      "sha256": "1be06acdf6f7b209876f49fd0ac9e3241189c2a5feb1aa0bc35135ee77e618ec"
+    },
+    {
+      "path": "experiments/2026-10-12-conjecture-shots/REVIEW-RESPONSE.md",
+      "sha256": "2a996eda0ee1e8f37fd6abd53c256e3258c5f407ebdce0ae0c24b3ef43371db1"
+    },
+    {
+      "path": "data/raw/2026-12-13-four-routes/objects.json",
+      "sha256": "1ee4855aa8ae5739ed64ebf522c77a95adbbbb74ba275cc25065209d787f0539"
+    },
+    {
+      "path": "data/raw/2026-12-13-four-routes/map.json",
+      "sha256": "167364b6039d9973fac81dd70fe00c89c3821dec3dd95bc1941b09e29b21628b"
+    },
+    {
+      "path": "experiments/2026-12-13-four-fronts/routes/prediction.json",
+      "sha256": "b74da552ac52ffcb211ee93ecd1ea101772626df80a2a8939b59b3255534d684"
+    }
+  ],
+  "components": {
+    "person_signs_on_round_seals": {
+      "computable": true,
+      "score": 0.47300103842159913,
+      "null_mean": 0.02328109238753584,
+      "null_sd": 0.1043039232916015,
+      "distance_sd": 4.311630203753558,
+      "p_one_sided": 0.0001,
+      "draws": 9999,
+      "alpha": 0.05,
+      "null_quantiles": {
+        "q025": -0.07165109034267902,
+        "q50": 0.07632398753894098,
+        "q95": 0.26064382139148506,
+        "q975": 0.2751817237798546
+      },
+      "null_min": -0.07165109034267902,
+      "null_max": 0.47196261682243,
+      "pass": true
+    }
+  },
+  "primary": {
+    "computable": true,
+    "score": 4.311630203753558,
+    "null_mean": -3.268823466843145e-17,
+    "null_sd": 1.0,
+    "distance_sd": 4.311630203753558,
+    "p_one_sided": 0.0001,
+    "draws": 9999,
+    "alpha": 0.05,
+    "null_quantiles": {
+      "q025": -0.9101496831026562,
+      "q50": 0.5085417065579941,
+      "q95": 2.2756836129773994,
+      "q975": 2.4150638196809004
+    },
+    "null_min": -0.9101496831026562,
+    "null_max": 4.30167447470331,
+    "pass": true
+  },
+  "seed": 13122026,
+  "permutations": 9999,
+  "alpha": 0.05,
+  "sample_sizes": {
+    "person_signs_on_round_seals": {
+      "units": 1511,
+      "eligible_signs": 324,
+      "min_sign_units": 2
+    }
+  },
+  "reliability": {
+    "person_signs_on_round_seals": {
+      "eligible_signs_both_halves": 170,
+      "units_by_half": [
+        747,
+        764
+      ],
+      "pearson": 0.12869172432258083,
+      "spearman": 0.39962400483895144,
+      "computable": true
+    }
+  },
+  "discovery_resplit_stability": {
+    "person_signs_on_round_seals": {
+      "re_splits": 5,
+      "computable_half_contrasts": 10,
+      "mean": 0.4206178108179344,
+      "sd": 0.0799293134677763
+    }
+  },
+  "reliability_population": "evaluated population",
+  "influence": {
+    "person_signs_on_round_seals": {
+      "criterion": "rank",
+      "pass": true
+    }
+  },
+  "pass": true,
+  "pass_rule": "All declared measures computable; joint within-band p <= alpha; every prediction uses rank or passes component leave-one-out"
+}

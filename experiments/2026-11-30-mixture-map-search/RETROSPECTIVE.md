@@ -1,0 +1,11 @@
+# Why we compared scores and maps separately
+
+The CRYPTO-10 audit put an exact number on six failures of its search. A known permutation gave a higher training likelihood than the permutation the optimizer returned. We used the same fitted models and encoded records to see what an extended search would recover. We kept a baseline that could spend the same number of candidate evaluations on additional restarts because the old comparison had already shown that initialization mattered.
+
+The original result path is a symbolic link to local storage. We used the tracked gzip package and assembled the original byte stream in memory. The chunk checks caught changes at the source-file level, and the whole-stream hash establishes which historical result supplied the fitted parameters and candidate maps. We matched the condition keys across this result, the independent diagnostic table and the saved encoded worlds.
+
+The full space has 20! permutations. We used a restriction of seven code images to check part of each historical landscape, with the other thirteen images fixed. On fresh seven-symbol cases we could afford to enumerate the whole space. A separate calculation multiplies probabilities directly and reverses the enumeration order. The historical upper bound relaxes the requirement for one map across records and components. Its interval is informative about exactly how much of the full-space question remains unresolved.
+
+The uniform control makes the difference between objective recovery and generating-map recovery concrete. Every permutation has the same score, and an exact generating-map recovery there depends on which tied permutation is returned. We kept both the literals and the scores, along with the finite tie sets, so this distinction can also be inspected in the nonuniform cases.
+
+The proposed search reached or exceeded the generating map on all six saved cases, but the fresh comparison gave just four score wins against three losses. The exact recovery counts stayed equal. The largest gap still open was global certification in the historical spaces: the relaxation gave valid but wide intervals. In one historical case the restricted enumeration continued improving after both budgeted searches stopped. Those checks give a reason to pursue tighter bounds if certifying a twenty-symbol optimum becomes the target.

@@ -1,0 +1,22 @@
+# Do the differences abroad survive the change in sign inventory?
+
+13 December 2026 · Exploratory refinement · Graphic and comparative targets
+
+The [earlier search](../../../ideas/six-fronts/README.md) counted 14 of 20 known pairs on five square seals overseas and one of 25 on six round seals. Two long square inscriptions supplied 12 matches. The [October foreign-finds analysis](../../2026-10-12-published-claim-tests/foreign-finds/REPORT.md) and [round seal comparison](../../2026-10-12-round-seal-tradition/REPORT.md) already established a vocabulary difference. We now ask if familiar signs that could have formed familiar pairs were arranged to do so. The [revised joins](../../../ideas/six-fronts/west/objects.md) supersede several western catalogue links for this search.
+
+## Comparison fixed before calculation
+
+Use the eleven complete square and circular faces of the prior [table](../../../ideas/six-fronts/crossings.json), retaining the exclusion of 5228.1 and the five-region reference of 1,309 complete seal texts. Compare the following quantities for each seal.
+
+* Count adjacent positions, those with both signs present somewhere in the reference, and positions with an attested directed pair. Also report support after allowing either direction. Independent reversal is a generous bound on a reading, not an authentic orientation.
+* Permute all positions separately within each line, including repeated signs, and count supported adjacent positions. For each shape sum the observed counts, exact mean and both inclusive tail areas by convolution. Also report the fraction of possible gains above the mean realized by the observed order. Compare the square seals omitting Kish and Gonur together and a round scenario omitting the single, paired and altered person signs (090, 091, 093) from the score. After omission, ignore adjacent positions touching a figure without splicing the broken string. Direct support in the observed direction is primary. Include a circular reading stress test that tries every starting point and both directions on the round seals.
+* Compare each focal text with distinct complete South Asian square texts of the same length, leaving each comparator text out of its own reference. Within that length prefer the same animal class where possible. Count pairs that recur on at least one other face, then tighten to a different site. Report empty strata explicitly. The natural unit is a whole inscription. A comparison that reverses after removing the two longest inscriptions cannot generalize to all square seals.
+* Chronology requires object-level phases, dates and manufacture evidence. Trace reported foreign identities to publications and review the strongest early and late cases. Keep production, deposition and typological estimates separate. Score no absolute historical direction from these 11 texts.
+
+## Graphic class diagnostic
+
+Run `python -m bench meaning-map` in synthetic mode, then apply the [prediction](prediction.json) once to all known-site Lipi square and circular seals with at least two legible signs, allowing damage. Exclude 5228.1 (pseudo-script) and 5230.1 (design). Remove placeholders and blanks. Join catalogue aliases and identical complete seal texts including two-sign texts. Use a single value per connected group. Omit groups mixing shapes. Include signs found in at least two groups, labelling 090, 091 and 093 as figures and all other eligible signs as comparison signs. Use the default frequency bands, 9,999 permutations, seed 13122026 and rank criterion. A positive contrast with joint rearrangement probability at most .05 and a passing influence rule describes this sample only. An undefined score counts as unresolved. All three figures were chosen after previous inspection. Also report which figure signs actually enter. A figure label says nothing about how the sign was pronounced.
+
+## Limits and checks
+
+This is an exposed-population description. Do not invoke the confirmation loader. Stop after the listed comparisons and source checks. Label further changes as post-outcome. Save frozen specifications, input and output hashes, versioned aggregate JSON, local object records, primary source locators and a check by independent calculation. A positive signal on the round seals after controlling for inventory would justify a test of shared order. A negative signal supports no stronger conclusion than a difference in the sampled combinations.

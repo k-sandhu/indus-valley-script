@@ -1,0 +1,12 @@
+# Mackay's plate photographs confirm the second object link
+
+The candidate identified from the registration in CISI 2 p. 438 is the object photographed as No. 649 in Mackay's *Further Excavations at Mohenjo-daro*, vol. II. His Plate XCIX shows an impression and CISI 2 p. 158 gives both the seal and an impression. In impression orientation, both have a nearly square edge with four recessed centres surrounded by concentric rings. In each, the two lower ring centres sit left of the centres above them and the right centres sit lower than the left ones. The upper-left outer ring comes close to the top edge, while the lower-right ring comes close to the bottom edge. The other proposed FC digit leads to No. 609, an animal seal on Plate XCVIII. The neighboring CISI 2 four-circle object M-1260 has a rounded outline and a different ring pattern. We can add the second same-object link. The blurred FC digit remains open in the literal CISI transcription.
+
+Mackay's No. 210 on Plate LXXXVI supports the first link, to the object on CISI 2 p. 113. The two impressions preserve a shallow strip with a straight base, curving upright relief on the left, a taller trace near the middle, and a low curling feature on the right. Their upper edges differ. Mackay's impression has a rounded upper profile and the CISI impression rises toward the right. The fragment profile therefore supplies partial evidence. The two competing Mackay entries, Nos. 110 and 140 on Plate LXXXV, preserve taller faces with upper registers. The earlier link remains supported by both catalogue keys, and the plate comparison favors the same pairing.
+
+| Audit | Mackay vol. II plate | PDF page in both local copies | CISI 2 printed and PDF pages | Disposition |
+|---|---|---:|---|---|
+| First link | LXXXVI, lower edge of page | 186 | 113, 148 | Earlier same-object link stands |
+| Second link | XCIX, upper left | 212 | 158, 193 | Earlier possible match becomes same-object |
+
+We checked the labelled images in the two held Mackay PDFs and used a full-size scan of Plate LXXXVI to inspect the first impression. The two PDFs reproduce the same printed publication. We compared the lower-case CISI views to Mackay's impression views, retaining their orientation. The upper-case CISI seal faces give the mirror views. This follow-up uses only the two objects selected in the catalogue audit and their previously identified competing Mackay entries. It is an authored extension of that audit. [Catalogue audit](../REPORT.md) · [Image locations and replay](SOURCES.md)

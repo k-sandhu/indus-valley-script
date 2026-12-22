@@ -1,6 +1,6 @@
 # Writing rules
 
-We adopted plain writing throughout the repository on 2 October 2026. These rules apply to new manuscripts, methods, notes and future edits. Historical evidence is preserved unchanged; its original wording remains part of the record.
+We use plain language for finished project writing. Exploratory drafts can use whatever form helps develop an idea, including a dialogue, a speculative translation or a sketch. Make the provisional status clear once. Keep source titles accurate and preserve historical evidence in its original wording.
 
 ## What the recent sources actually support
 

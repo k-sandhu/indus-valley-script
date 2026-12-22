@@ -2,11 +2,13 @@
 
 This directory holds our own claims about the Indus script, inscribed objects, cities, urban institutions and post-urban continuity, stated at full strength. The evidence record elsewhere in the repository reports what has been measured; this directory states what we currently think is true and how we would find out that it is wrong. Working readings, functional proposals, urban-layout hypotheses and cultural-transmission mechanisms belong here.
 
-Each conjecture is one file, `C-NNNN-short-name.md`, copied from [TEMPLATE.md](TEMPLATE.md). The claim is written plainly, as if true, with no qualifying phrases. Its uncertainty is carried by the single `credence` number, the author's probability that the claim holds as stated, and by the predictions that would move that number.
+Develop ideas freely in conversation or in `ideas/`. Proposed translations, rival theories and sketches can stay there without a score or a testing plan. The requirements below apply to formal cards and their evaluations. See [the exploration guidance](../../AGENTS.md#explore-freely-by-default).
+
+Each formal conjecture is one file, `C-NNNN-short-name.md`, copied from [TEMPLATE.md](TEMPLATE.md). The claim is written plainly, as if true, with no qualifying phrases. Its uncertainty is carried by the single `credence` number, the author's probability that the claim holds as stated, and by the predictions that would move that number.
 
 A conjecture needs predictions that could fail, each with a pass rule, and a kill condition, the outcome that would make it dead. Earlier proposals of the same idea are listed in `prior_proposals`; a conjecture can be valuable without being new. When a test runs, its outcome and the revised credence are added to the card's record. A conjecture becomes a finding in the evidence record only when predictions frozen before the data were examined pass on that data, or when a prospective prediction about new material comes true. Dead conjectures stay in the directory with their record, so later contributors can see what failed and why.
 
-For inscription-corpus claims, tests follow the two-stage design of [the conjecture shots](../../experiments/2026-10-12-conjecture-shots/DESIGN.md). The corpus is split into two halves. A shot explores the discovery half without restriction, then freezes its predictions and tests them once on the confirmation half. The first two shots led to [seven further rules](../../experiments/2026-10-12-conjecture-shots/REVIEW-RESPONSE.md#rules-for-the-next-shots):
+Confirmatory tests of inscription-corpus claims follow the two-stage design of [the conjecture shots](../../experiments/2026-10-12-conjecture-shots/DESIGN.md). The corpus is split into two halves. A shot explores the discovery half without restriction, then freezes its predictions and tests them once on the confirmation half. The first two shots led to [seven further rules](../../experiments/2026-10-12-conjecture-shots/REVIEW-RESPONSE.md#rules-for-the-next-shots):
 
 - All shots that share a confirmation half freeze their predictions before any of them reads it.
 - Predictions that share objects carry a joint rule for changing the credence.
@@ -16,11 +18,11 @@ For inscription-corpus claims, tests follow the two-stage design of [the conject
 - Shots that withhold site strip the catalogue numbers of the Corpus of Indus Seals and Inscriptions (CISI), whose prefixes reveal the site.
 - The confirmation half of the October 12 split is spent for seal size, site and motif: new tests of those need new material or a new partition.
 
-Archaeological, town-layout, archaeobotanical and historical-continuity conjectures follow the same discipline without forcing non-script records through the inscription split: freeze the sample eligibility, coding rules, controls, power requirement and joint credence update before opening new surveys, strata, botanical tables or lexical corpora.
+For confirmatory studies of archaeology, town layout, archaeobotany or historical continuity, freeze eligibility, coding rules, controls, power requirements and the joint credence update before opening reserved material.
 
 The credence computed by a test's frozen rules and the credence after review can differ. The card's `credence` field holds the current best estimate, and the history keeps both.
 
-The `risk` field records how unlikely the author thinks the claim is at the outset. We aim for about a third of open conjectures to be long shots.
+The `risk` field records how unlikely the author thinks the claim is at the outset. Pursue as many long shots as the question warrants.
 
 ## Script and inscribed objects
 

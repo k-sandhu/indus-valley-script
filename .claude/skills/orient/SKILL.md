@@ -5,6 +5,8 @@ description: "Use when entering this repository or locating the evidence for a t
 
 # Orient
 
-Read [AGENTS.md](../../../AGENTS.md), then [MAP.md](../../../knowledge/MAP.md) or run `python tools/kb.py search <terms>`. Read the relevant cards and their linked experiment package. Before analysis, read [DATA.md](../../../knowledge/DATA.md) and the relevant retrospective; use the registry’s retry condition to decide whether new work is justified.
+Start with [AGENTS.md](../../../AGENTS.md#explore-freely-by-default). For exploration, use the sources that help answer the question. If the aim is an independent reading, try it before reviewing earlier interpretations.
 
-For a reading, key, meaning map, conjecture, restoration model or segmentation, read [bench/README.md](../../../bench/README.md) and the relevant task guide before choosing a test.
+For a formal study, use [MAP.md](../../../knowledge/MAP.md) or `python tools/kb.py search <terms>` to locate relevant attempts, cards, data gaps and retrospectives. Consider what earlier failures tell us about the proposed test.
+
+For a formal evaluation of a reading, key, meaning map, conjecture, restoration model or segmentation, read [bench/README.md](../../../bench/README.md) and the relevant task guide before choosing a test.

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The jar and the counter · Field notes</title>
+<style>
+@font-face{font-family:Indus;src:url('@@FONT@@') format('woff2');font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#213731;--paper:#f6f2e8;--line:#ccc8b9;--rust:#984426;--green:#15594e;--light:#e1e9df}
+body{background:var(--paper);color:var(--ink);margin:0;font:17px/1.52 system-ui,sans-serif}
+main,footer,nav{width:min(1130px,92%);margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:22px 0 15px;border-bottom:1px solid var(--ink);font-size:14px}
+nav strong{margin-right:auto;letter-spacing:.09em;text-transform:uppercase}
+h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:400;line-height:1.11;text-wrap:balance}
+h1{font-size:clamp(43px,6.25vw,80px);letter-spacing:-.045em;margin:15px 0 22px}
+h2{font-size:clamp(32px,4vw,51px);letter-spacing:-.025em;margin:10px 0 23px}
+h3{font-size:27px;margin:5px 0 14px}
+a{color:var(--green);text-underline-offset:3px}
+p{margin:.5em 0 1em;max-width:74ch}
+section{border-top:1px solid var(--line);padding:38px 0 44px}
+header{padding:36px 0}
+.tag,th{color:var(--rust);font:bold 12px/1.4 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.lead{font-size:clamp(22px,2.35vw,29px);max-width:64ch;line-height:1.35;margin:0}
+.grid,.pair{display:grid;gap:clamp(18px,3vw,40px);align-items:start;grid-template-columns:1fr 1fr}
+.grid{grid-template-columns:1.17fr 1fr}
+.grid>*,.pair>*{min-width:0}
+figure{margin:0 0 18px}
+img{max-width:100%;width:100%;height:auto;display:block}
+figcaption,.note,footer{font-size:14px;line-height:1.45;color:#4e5d54;margin:8px 0}
+aside{background:#e8e2d2;padding:22px;border-top:3px solid var(--rust)}
+details{border-block:1px solid var(--line);padding:14px 0;margin-top:16px}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+details[open] summary{margin-bottom:15px}
+button{font:600 15px/1.25 system-ui;color:var(--green);padding:10px 13px;border:1px solid var(--green);background:transparent;border-radius:4px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--green);color:white}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+.controls{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
+.sig{display:flex;align-items:center;gap:9px;flex-wrap:wrap;border-block:1px solid var(--line);margin:10px 0;padding:14px 0}
+.char{text-align:center;display:grid;gap:5px}
+.char b{font:normal 42px/1.22 Indus}
+.char small,code{font:600 14px/1.35 Consolas,monospace}
+.change{color:var(--rust);background:#f9e7d6}
+.split{margin:0 4px;color:#877c65}
+#case{font-weight:600;color:var(--rust);margin:12px 0 0}
+#token{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:center;margin:0 0 10px}
+#token img{max-height:170px;object-fit:contain}
+.mini img{max-height:240px;object-fit:contain;background:#e9e4d6}
+.lab{background:#173f38;color:#fff9ed;padding:24px}
+.lab .tag{color:#e5bb85}.lab p{font-size:15px}.lab .controls button{border-color:#ece8d9;color:white}
+.lab button:hover,.lab button[aria-pressed=true]{color:var(--ink);background:#f9f3e4}
+label{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+output{font-weight:bold;font-variant-numeric:tabular-nums}
+input{accent-color:#ffd29a;width:100%;margin:14px 0}
+.track{position:relative;background:#41625b;height:17px;margin:5px 0 18px}
+.track i{display:block;position:absolute;left:45%;height:29px;top:-6px;border-left:2px solid white}
+.track span{display:block;height:100%;background:#e6b980;transition:width .08s}
+.track:last-of-type span{background:#9dd5c0}
+#bounds{font-size:21px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:12px 8px}
+th:first-child,td:first-child{text-align:left}
+td small{display:block;color:#53665f}
+footer{margin:0 auto;padding:26px 0 50px;border-top:1px solid var(--line)}
+@media(max-width:790px){.grid,.pair{grid-template-columns:1fr}.char b{font-size:clamp(24px,7.3vw,40px)}.char small{font-size:12px}
+.sig{gap:5px}.lab,aside{padding:16px}header{padding:25px 0}section{padding:25px 0}nav strong{flex-basis:100%}th{letter-spacing:.05em}#token{grid-template-columns:82px 1fr;gap:12px}
+th,td{padding:9px 4px}body{font-size:16px}}
+</style>
+<nav><strong>Indus · Object studies</strong><a href="#jar">Jar 10252</a><a href="#reading">Read the tablets</a><a href="#capacity">Test the scale</a><a href="#size">Compare sizes</a></nav>
+<main>
+<header>
+<div class="tag">Harappa and Kalibangan · 13 December 2026 · Working hypothesis</div>
+<h1>The jar and the counter</h1>
+<p class="lead">Did a small tablet carry part of the message written on a much larger jar? A line of three strokes and a V gives us a way to test that idea.</p>
+</header>
+<section id="jar">
+<div class="grid">
+<div>
+<div class="tag">01 &nbsp; Harappa · Mound F · Trench IV</div>
+<h2>Seven signs on the outside</h2>
+<p>Jar 10252 survives in the excavation report as a row across two pages. The excavators found the jar in pieces. They recorded two lines of writing and seven signs on the jar, along with a small faience object inside it.</p>
+<figure><a href="@@LOCATIONPDF@@"><img src="@@LOCATION@@" alt="Vats’s table with jar 116 in square I 12/4, nine feet down"></a>
+<figcaption>Vats, Table I, p. 266. The measurements column is blank.</figcaption></figure>
+<figure><a href="@@ENTRYPDF@@"><img src="@@ENTRY@@" alt="Right half of entry 116 with the small sealing and the seven pictograms on the jar"></a>
+<figcaption>Page 267. Read the last two columns together. The same row lists bones, smaller vessels, charcoal, shell and traces of cereal. This was a mixed deposit.</figcaption></figure>
+</div>
+<aside>
+<div class="tag">The two finds</div>
+<h3>Inside the jar</h3>
+<div id="token"><a href="@@TOKENPDF@@"><img src="@@TOKEN@@" alt="Both views of the object numbered 671 in Vats"></a><div>Vats calls no. 671 a sealing. Lipi reads <b>three strokes and a V</b> on one side. The plate is faint. The four positions on the other side are unreadable.</div></div>
+<p class="note">The urn table calls it discoid. The seal catalogue gives a length and diameter, and classifies it as cylindrical. Both accounts point to 671.</p>
+<h3>In the same square</h3>
+<figure><a href="@@NEARBYPDF@@"><img src="@@NEARBY@@" alt="H-891. The right panel shows a V with three strokes."></a>
+<figcaption>H-891, field 9057. CISI II, p. 337. The right panel shows the three strokes distinctly. The first sign of the other side is damaged.</figcaption></figure>
+<p>Vats lists 9057 among scattered finds in the same square, stratum and depth as the jar. Only 671 was recorded inside.</p>
+</aside>
+</div>
+<details><summary>How unusual was that combination?</summary>
+<p>Among 176 numbered entries in Table I, the excavators explicitly describe three inscribed jars (18, 35, 116) and three jars containing a seal or sealing (54, 116, 156). Only 116 belongs to both groups. Missing entries tell us little about what a broken pot originally bore.</p>
+<a href="@@LISTPDF@@"><img src="@@LIST@@" alt="Vats, p. 66, scattered find 9, with its comparison to plate 457"></a>
+</details>
+</section>
+<section id="reading">
+<div class="tag">02 &nbsp; A proposed reading</div>
+<h2>Could one line give the amount?</h2>
+<div class="grid"><div>
+<p>Vats compared 9057 to no. 457, now H-296. We can follow his comparison sign by sign. The diagrams follow catalogue reading order from left to right. The photographs retain the orientation of the plates.</p>
+<div class="controls" id="switch">
+<button data-key="891" aria-pressed="true">H-891</button>
+<button data-key="296" aria-pressed="false">H-296</button>
+<button data-key="2183" aria-pressed="false">H-2183</button>
+<button data-key="prediction" aria-pressed="false">First bet · Seven</button>
+<button data-key="fish" aria-pressed="false">Rival · Fish</button>
+</div>
+<div aria-live="polite">
+<div class="sig" id="glyphs"></div>
+<p id="case"></p><p id="explain"></p></div>
+<p class="note">The stroke group coded 017 has seven short strokes. It counts as one sign. The seven signs Vats counted on the jar are a separate observation.</p>
+</div>
+<figure><a href="@@COMPARISONPDF@@"><img src="@@COMPARISON@@" alt="Two sides of H-296 at left with their mirrored impressions at right"></a>
+<figcaption>H-296, CISI I, p. 224. Each row shows one face and its impression. The scratched outlines in the upper row matter as much as the clear tally below.</figcaption></figure></div>
+<h3>What changed when we checked the older catalogue</h3>
+<div class="pair">
+<div>
+<figure><a href="@@OLDTOKENPDF@@"><img src="@@OLDTOKEN@@" alt="The reading of the jar counter in Helsinki 3671, with two uncertain shapes and a clear cup with three strokes"></a>
+<figcaption>Helsinki 3671 · The object from inside the jar. Look for the striped fish and the bent stroke near the centre. Underlining marks doubt.</figcaption></figure>
+<figure><a href="@@OLDMATCHPDF@@"><img src="@@OLDMATCH@@" alt="The same pair in row 3348 of the Helsinki corpus"></a>
+<figcaption>Helsinki 3348 · Harappa H-209. The pair here corresponds to Lipi 255 435. Read both older drawings from right to left.</figcaption></figure>
+<p>All four five-sign texts with that pair in positions two and three end in 690 740. Only H-1797 comes from Harappa. Its tally is two, so using its text with three is a new prediction.</p>
+<figure><a href="@@FRAGMENTPDF@@"><img src="@@FRAGMENT@@" alt="H-703, with a block of small strokes on the left view and three large strokes with a V above an animal in the two right views"></a>
+<figcaption>H-703 · The catalogue reads 055 255 435 on the broken face and 033 700 above the animal. This is the opening and count we predict together. The left edge is hard to read.</figcaption></figure>
+</div>
+<div>
+<figure><a href="@@RINGSPDF@@"><img src="@@RINGS@@" alt="H-1938 with striped fish and bent sign on one face, V and three strokes and three dotted circles on the others"></a><figcaption>H-1938 · Excavation drawing, fig. 13.44f. The fish group, three strokes and three dotted circles occur together on one object.</figcaption></figure>
+<p>H-1937 carries the same four-sign text with four strokes. That makes the tally the part we expect to change. The fish group may identify whose allocation this is.</p>
+</div></div>
+<details><summary>Why the first bet lost ground</summary>
+<div class="pair"><figure><a href="@@DOUBLEPDF@@"><img src="@@DOUBLE@@" alt="Helsinki entries 3457 and 3866, both with an uncertain first sign"></a><figcaption>Helsinki 3457 and 3866 · The same transcription twice, with both opening signs unresolved.</figcaption></figure>
+<p>The older catalogue grouped the nearby tablet and its comparison together. Their resemblance had already informed that catalogue, so the repeated code cannot settle what was on the missing jar. The fish prediction draws on the piece actually recorded inside. It depends on two uncertain marks.</p></div></details>
+<details><summary>Can the strokes and V occupy separate surfaces?</summary>
+<div class="pair"><figure><a href="@@SPLITPDF@@"><img src="@@SPLIT@@" alt="Four different surfaces on bar H-367"></a><figcaption>H-367, CISI I, p. 232. Vats no. 8148.</figcaption></figure>
+<p>Vats describes a V on one face and three strokes on the opposite face of this bar. A third face shows two dotted circles. Combining the first two faces gives a familiar pair. The circles give a different count.</p></div></details>
+</section>
+<section id="capacity">
+<div class="tag">03 &nbsp; Kalibangan · KLB-1 · 21506</div>
+<h2>Would two measures fill this jar?</h2>
+<div class="grid"><div>
+<figure><a href="@@POTPDF@@"><img src="@@POT@@" alt="K-90 with a three-interval white, black and white scale beneath"></a><figcaption>K-90, CISI I, p. 319. The jar spans about 6.14 intervals across and 5.56 high. The scale has no printed unit.</figcaption></figure>
+</div>
+<div>
+<p>Wells suggested joining two cuts on the rim to the V on the shoulder. At 40.4 litres per stroke, the result would be about <strong>81 litres</strong>. Try different lengths for each interval on the bar.</p>
+<div class="lab">
+<div class="tag">Scale experiment · hypothetical dimensions</div>
+<div class="controls" id="scales"><button data-cm="5" aria-pressed="true">5 cm</button><button data-cm="8" aria-pressed="false">8 cm</button><button data-cm="10" aria-pressed="false">10 cm</button></div>
+<label for="cm">Length per interval <output id="unit"></output></label>
+<input type="range" id="cm" min="4" max="10" step="0.01" value="5">
+<div aria-live="polite"><p id="bounds"></p>
+<label>Enclosing cylinder <output id="cyl"></output></label>
+<div class="track"><span id="cylbar"></span><i></i></div>
+<label>Ellipsoid model <output id="ell"></output></label>
+<div class="track"><span id="ellbar"></span><i></i></div>
+<p>The white mark indicates 81 litres. Both shapes ignore the thickness of the clay.</p>
+<strong id="result"></strong></div>
+</div>
+<p class="note">At the proposed radius of 16.4 cm, even a straight cylinder needs 95.9 cm of height. The photograph shows a pot wider than it is tall. The actual volume remains unknown.</p>
+</div></div>
+<details><summary>Inspect the rim, shoulder and excavation photographs</summary>
+<div class="pair"><div>
+<figure><a href="@@RIMPDF@@"><img src="@@RIM@@" alt="Two scratches on the rim"></a><figcaption>The rim carries two strokes.</figcaption></figure>
+<figure><a href="@@SHOULDERPDF@@"><img src="@@SHOULDER@@" alt="Shoulder with V at right and two further signs toward the left"></a><figcaption>The shoulder starts at right with a V. Lipi gives 700 798 740.</figcaption></figure>
+<figure><a href="@@FIELDPDF@@"><img src="@@FIELD@@" alt="The excavated storage jar photographed in a section with a vertical bar"></a><figcaption>Indian Archaeology 1966–67, plate XXII A. The shoulder damage matches the later report. This rod has its own perspective and scale.</figcaption></figure>
+</div><figure><a href="@@EXCAVATIONPDF@@"><img src="@@EXCAVATION@@" alt="Kalibangan report showing three views of 21506 together"></a><figcaption>The excavation report, fig. 9.149, unites all three views under item 92.</figcaption></figure></div>
+<div class="pair"><p>There is a second comparison at KLB-1. Lipi reads 798 740 on the copper tablet K-158. The excavators recognize the first sign but describe the other as unclear. This weakens the proposed exact match.</p><figure class="mini"><a href="@@COPPERPDF@@"><img src="@@COPPER@@" alt="Kalibangan copper tablet, shown in the orientation of the original page"></a><figcaption>Surface find 711, fig. 9.82a, as printed.</figcaption></figure></div>
+</details>
+</section>
+<section id="size">
+<div class="tag">04 &nbsp; 151 Harappa tablets</div>
+<h2>The size pattern changes with the comparison</h2>
+<div class="pair"><div><table><thead><tr><th>Tablet</th><th>Two</th><th>Three</th><th>Four</th></tr></thead><tbody id="sizes"></tbody></table>
+<p class="note">Median length × width in square millimetres. Each heading gives the number of strokes next to V. Each object contributes once.</p></div>
+<div><p>In both classes, the tablets with four strokes tend to be smaller. Keep the text on the other side fixed and seven of ten comparable groups go the other way. Two decrease and one ties.</p>
+<p>Within one clump, 16 tablets share a four-stroke transcription. The three groups distinguished by the excavators average 12.18, 11.36 and 9.55 mm long.</p></div></div>
+<aside><h3>Our wager</h3><p>The strokes give the amount assigned to a named account. The small piece can repeat the amount on a jar. To test this, look for the original drawing or fragments of 10252. Before reading the signs, record how many there are on each line. A clear three-plus-four division defeats our five-plus-two prediction.</p></aside>
+</section>
+</main>
+<footer>Images open their original local PDF pages. Source photographs remain on the private data drive. <a href="@@REPORT@@">Methods, sources and qualifications</a></footer>
+<script>
+const $=s=>document.querySelector(s);
+const readings={
+ '891':['? 017 590 740 400','033 700','H-891 · Same square as the jar','The damaged edge leaves the opening sign uncertain. We read the other side provisionally as “three measures.”'],
+ '296':['920 017 575 740 400','033 700','H-296 · The comparison selected by Vats','The opening sign is 920. The middle sign is coded 575 here and 590 on H-891. Both tablets carry three strokes beside the V.'],
+ '2183':['798 017 575 740 400','032 700','H-2183 · A change of amount','The four signs after 798 match the end of H-296. This time the V has two strokes. The catalogue rates this tablet poor.'],
+ prediction:['920 017 590 740 400','033 700','First prediction for 10252 · From the nearby tablet','We borrow the opening sign from H-296 and retain 590 from H-891. All seven signs here are conjectural. A different opening defeats this exact reading.'],
+ fish:['055 255 435 690 740','033 700','Second prediction for 10252 · From the object inside','This reading combines the long text of H-1797 with the tally of 671. Both reconstructions predict five signs and two. The second sign distinguishes them immediately.']
+};
+function select(parent,b){document.querySelectorAll(parent+' button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)))}
+function show(b){
+ select('#switch',b);
+ const [a,c,title,body]=readings[b.dataset.key];
+ const face=s=>s.split(' ').map((x,i)=>'<span class="char '+((s===a?[0,2]:[0]).includes(i)?'change':'')+'"><b style="font-family:'+(x==='?'?'Georgia':'Indus')+'">'+(x==='?'?'?':String.fromCodePoint(57344+Number(x)))+'</b><small>'+x+'</small></span>').join('');
+ $('#glyphs').innerHTML=face(a)+'<span class="split">/</span>'+face(c);
+ $('#case').textContent=title;$('#explain').textContent=body;
+}
+document.querySelectorAll('#switch button').forEach(b=>b.onclick=()=>show(b));show($('#switch button'));
+const g=@@GEO@@;
+function scale(){
+ const n=Number($('#cm').value),w=n*g.diameter_intervals,h=n*g.height_intervals;
+ const v=Math.PI*w*w*h/4000;
+ select('#scales',$('[data-cm="'+n+'"]'));
+ $('#unit').value=n.toFixed(2)+' cm';
+ $('#bounds').textContent=w.toFixed(1)+' cm wide × '+h.toFixed(1)+' cm tall';
+ for(const [k,x] of [['cyl',v],['ell',v*2/3]]){
+  $('#'+k).value=x.toFixed(1)+' L';$('#'+k+'bar').style.width=x/180*100+'%';
+ }
+ $('#result').textContent=v<81?'Even the enclosing cylinder falls short.':v*2/3<81?'Only the enclosing cylinder reaches 81 litres.':'Both outer shapes reach 81 litres. Interior measurements would decide the capacity.';
+}
+$('#cm').oninput=scale;document.querySelectorAll('#scales button').forEach(b=>b.onclick=()=>{$('#cm').value=b.dataset.cm;scale()});scale();
+const stats=@@SUMMARY@@;
+for (const [id,name] of [['TAB:I','Incised'],['TAB:B','Relief']]){
+ $('#sizes').insertAdjacentHTML('beforeend','<tr><td>'+name+'</td>'+[2,3,4].map(i=>'<td>'+stats[id][i].median_mm2.toFixed(1)+'<small>n = '+stats[id][i].objects+'</small></td>').join('')+'</tr>');
+}
+</script>
+</html>
