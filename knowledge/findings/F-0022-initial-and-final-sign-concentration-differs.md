@@ -23,3 +23,5 @@ Indus texts start with more varied signs than they end with: normalized initial-
 # Scope
 
 Entropy here measures how varied the signs at one position are. The statistic describes this population. In readable corpora it changes with genre and with counting signs or words, so the language rule fixed in advance leaves every candidate language tied.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The difference is +0.267 and the result holds. Leaving out random signs of the same frequency and place raises it as much.

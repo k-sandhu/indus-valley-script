@@ -23,3 +23,5 @@ Indus stroke groups took 3.61 different values on average before each sign they 
 # Scope
 
 The sign after a stroke group is treated as the counted item, and stroke counts are compared with edited Ur III quantities. Direction, units and selection have separate sensitivity analyses. The result measures how fixed number–item combinations are in this representation.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The mean is 3.50 values, against 4.46 to 5.20 in Ur III samples of the matching size, and the result holds.

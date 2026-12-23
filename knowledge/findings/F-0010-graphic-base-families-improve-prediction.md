@@ -22,3 +22,5 @@ Grouping sign codes into families with a shared base shape, as drawn up by coder
 # Scope
 
 The model predicts codes in Wells's sign list and falls back on the family for rare codes. Both coders were instances of one AI model working from sheets in Wells code order. A later exploratory check found that cuts of the Wells number line, which already groups similar shapes, carry much of the gain.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The gain on all texts is 0.0252 bits, or 0.0218 with the original mixing weights, and the result holds. On the 957 checked seals alone it weakens, from 0.0187 to 0.0153 bits, and still beats random groupings (p = 0.005). Leaving out random signs there gives 0.0159 to 0.0221.
