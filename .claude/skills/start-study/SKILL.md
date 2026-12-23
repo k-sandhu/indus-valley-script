@@ -1,9 +1,11 @@
 ---
 name: start-study
-description: "Use when creating a new experiment or a changed retry of earlier work."
+description: "Use when registering a formal study or a new evaluation of an earlier proposal."
 ---
 
 # Start study
+
+[Exploration](../../../AGENTS.md#explore-freely-by-default) can stay in conversation or in `ideas/`. Start here when moving to a formal study. Record earlier exposure and distinguish observations that prompted the idea from the evidence reserved to test it.
 
 Search prior attempts and read their retry conditions and retrospectives. Follow [CONTRIBUTING.md](../../../CONTRIBUTING.md) and the [experiment template](../../../templates/EXPERIMENT.md): create a dated owned directory, record the protocol before outcomes, then add a file in [registry/attempts](../../../knowledge/registry/attempts/). Choose fields from [VOCABULARY.md](../../../knowledge/registry/VOCABULARY.md); preserve earlier endpoints and disclose model and harness.
 

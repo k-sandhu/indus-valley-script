@@ -23,3 +23,5 @@ For held-out signs whose code never occurs in training, falling back on the base
 # Scope
 
 These are held-out signs whose exact Wells code is absent from the training fold. The comparison is the ungrouped Kneser–Ney bigram baseline. The published Parpola and Mahadevan groupings are scored separately in the same output.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The gain weakens from 0.410 to 0.274 bits per sign. Leaving out random signs gives 0.345 to 0.455. Most of the fall comes from the weight that mixes sign and family predictions, which is chosen again on the masked texts: with the original weights the gain is 0.390.

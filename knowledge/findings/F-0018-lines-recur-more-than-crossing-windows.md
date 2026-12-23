@@ -25,3 +25,5 @@ On 69 faces where the catalogue splits the text into lines, lines recurred elsew
 # Scope
 
 Recurrence means appearing within a clean single-line text on another object. Crossing stretches (crossing windows) are built under both possible line orders, and the conservative comparison takes, for each face, the order that favours them. The faces are eligible catalogue-divided faces, mostly square seals.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. Then 24 faces favour lines and 3 favour crossing stretches (p = 0.00005), and the result holds. The divided faces themselves have not been checked against photographs.

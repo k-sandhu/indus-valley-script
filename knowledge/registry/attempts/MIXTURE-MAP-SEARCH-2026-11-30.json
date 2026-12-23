@@ -1,0 +1,26 @@
+{
+  "id": "MIXTURE-MAP-SEARCH-2026-11-30",
+  "theme": "finite-sample-mixture-map-search",
+  "status": "completed-frozen-simulation-with-exhaustive-controls",
+  "question": "Can a stronger optimizer close Q-0034's saved score gaps under the original fitted-mixture objective?",
+  "outcome": "At equal additional map-evaluation budgets, transposition search closed all six saved score gaps and extra EM restarts closed four. Both recovered three generating maps. In 48 fresh twenty-symbol conditions transposition search won four scores, lost three and tied 41, with 25 exact recoveries for each arm. Both reached all 24 global seven-symbol optima, including three unique wrong optima and eight uniform controls with all maps tied.",
+  "challenge": "The full twenty-symbol objective permits 20! maps. Global bounds were wide, and improving the fitted likelihood could move the search farther from the generating permutation.",
+  "remedy": "Reconstruct the original fitted mixtures and encoded rows, hold the objective and candidate budgets fixed, check the historical score differences with a scalar implementation, and enumerate every permutation in the seven-symbol control grid.",
+  "evidence": [
+    "experiments/2026-11-30-mixture-map-search/PROTOCOL.md",
+    "experiments/2026-11-30-mixture-map-search/main-v1/freeze.json",
+    "experiments/2026-11-30-mixture-map-search/main-v1/results.json",
+    "experiments/2026-11-30-mixture-map-search/main-v1/verification.json",
+    "experiments/2026-11-30-mixture-map-search/REPORT.md",
+    "experiments/2026-11-30-mixture-map-search/RETROSPECTIVE.md",
+    "experiments/2026-11-30-mixture-map-search/population-check-v1/PROTOCOL.md",
+    "experiments/2026-11-30-mixture-map-search/population-check-v1/run-v2/freeze.json",
+    "experiments/2026-11-30-mixture-map-search/population-check-v1/run-v2/results.json",
+    "experiments/2026-11-30-mixture-map-search/population-check-v1/REPORT.md"
+  ],
+  "follow_up": "The exact seven-symbol population comparison reversed all three saved wrong winners and all seven wrong finite-sample selections in sixteen fresh conditions, even retaining the fitted reference.",
+  "retry_when": "New encoded sample sizes can test when these fixed-pair score orderings return, or a tighter full-space bound can certify more of the twenty-symbol instances.",
+  "status_class": "synthetic",
+  "area": "methods",
+  "authors": ["Codex desktop (GPT-6.2-Sol), design, code and main study", "Codex desktop (GPT-6), population-run completion and integration"]
+}

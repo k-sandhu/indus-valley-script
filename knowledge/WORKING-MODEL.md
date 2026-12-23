@@ -8,6 +8,8 @@ Signs are named by their numbers in the Wells sign list: 740 is the jar sign and
 
 The model does not yet include a language. Every attempt to choose one by fitting it to the texts has failed calibration, the test described in section 8. We will write a language section once the units of the script and the boundaries between them are fixed.
 
+On 22 December 2026 we repeated twelve of the sequence measurements behind Part 1 with doubtful signs left out: the 359 signs on 957 seals that a blind photograph check had rejected or left open. Eight hold, three weaken but still pass their own tests, and none fails ([masked rerun](../experiments/2026-12-22-masked-sequence-rerun/REPORT.md)). The twelfth stays open: six pairs of long seal texts could be the same once those signs are left out, although no judge's reading makes them so (section 1). The figures below are the original ones. Tablets and the remaining seals have not been checked.
+
 ## 1. Three kinds of inscribed object, three jobs
 
 The script was used for three different jobs, and most of its apparent oddness comes from mixing their texts in one corpus. Seals carry identity legends: who, or which office, authorises something. Harappa's moulded and incised tablets are standard tokens made in series: one face, the descriptor, names what the token is for, and another states its tier, a level or quantity class. Marks on pottery and small objects label contents or owners. Credence 0.6.
@@ -32,7 +34,7 @@ Seals whose legend closes with sign 820, a sign that usually opens legends, are 
 
 The 65 seal texts that recur, on 174 seals, are mostly short, and 41 of them occur at more than one site. Copies of a recurring text at Mohenjo-daro are found together in that city no more often than chance predicts. These texts are titles or role formulae held by several people, not names shared by relatives. Credence 0.55.
 
-Identical texts of four or more signs occur three to five times as often as a bigram model of the corpus predicts; such a model composes texts from the frequencies of adjacent sign pairs. These texts are therefore reused as wholes, not recomposed by chance. Some duplicates at smaller sites stay local: about 15% of shared texts by our estimate, and up to 25% is compatible with the data. Those may be family names or local offices ([seal-text identity](../experiments/2026-10-12-seal-text-identity/REPORT.md)).
+Identical texts of four or more signs occur three to five times as often as a bigram model of the corpus predicts; such a model composes texts from the frequencies of adjacent sign pairs. These texts are therefore reused as wholes, not recomposed by chance. The evidence leans on seals nobody has checked against a photograph, which appear in 20 of the 27 pairs of seals that share such a text. The checked seals alone give 7 pairs, against 2.2 expected from the model of the whole corpus and 5.2 from a model fitted to those seals only ([masked rerun](../experiments/2026-12-22-masked-sequence-rerun/REPORT.md)). Some duplicates at smaller sites stay local: about 15% of shared texts by our estimate, and up to 25% is compatible with the data. Those may be family names or local offices ([seal-text identity](../experiments/2026-10-12-seal-text-identity/REPORT.md)).
 
 ## 4. Offices worked across cities
 
@@ -56,7 +58,7 @@ The number of strokes is far more fixed by the sign that follows than a count in
 
 Many signs combine a base shape with added marks such as inner strokes or an enclosure. Signs that share a base behave alike in context, so bases are meaningful units and the added marks modify them. Credence 0.55.
 
-Grouping signs into families by their base improves the prediction of rare signs in texts held out from fitting, beyond random groupings of the same sizes, although the Wells numbering, which already places similar shapes together, captures most of that gain ([step 1](../experiments/2026-10-12-structure-first/step1-signs/REPORT.md)). Grouping signs by their added marks did not improve prediction, so the marks do not act as one consistent system.
+Grouping signs into families by their base improves the prediction of rare signs in texts held out from fitting, beyond random groupings of the same sizes, although the Wells numbering, which already places similar shapes together, captures most of that gain ([step 1](../experiments/2026-10-12-structure-first/step1-signs/REPORT.md)). On 957 seals checked against photographs the gain is about a fifth smaller once doubtful signs are left out, and it still beats random groupings ([masked rerun](../experiments/2026-12-22-masked-sequence-rerun/REPORT.md)). Grouping signs by their added marks did not improve prediction, so the marks do not act as one consistent system.
 
 ## 8. What the model says about decipherment claims
 
@@ -119,6 +121,7 @@ As a long-shot extension of section 13, a diagnostic agricultural operation pres
 - 20 October 2026, version 2: added the ordered fish field, failed narrow asterism test, standard four-unit Fish conjecture and source-qualified archaeological and regional comparisons. Frozen evaluations retain historical-exposure and author-verification status.
 - 27 October 2026: added the list of conjectures outside the integrated model.
 - 22 November 2026, version 3: expanded the working model into two integrated parts (Part 1: The script and inscribed objects; Part 2: Cities, institutions and post-urban continuity), bringing open urbanism, town-layout and continuity claims (C-0016 to C-0022) into sections 10–13 while keeping dead, weakened and rival conjectures listed below.
+- 23 December 2026: added the rerun with doubtful signs left out, at the start of Part 1 and in sections 3 and 7. No credence changed.
 
 ## Conjectures outside the integrated model
 

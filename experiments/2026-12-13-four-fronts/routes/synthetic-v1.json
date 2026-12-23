@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "task": "meaning-map",
+  "synthetic": true,
+  "provenance": [
+    {
+      "path": "bench/common.py",
+      "sha256": "411988b32d20a2acd8daaf1633eccfe9cfa2b2ffbafb9bf1a7f18493d8a7e41a"
+    },
+    {
+      "path": "bench/__main__.py",
+      "sha256": "1df901f95ddbe76ebbc56868a640eccfac89addb568e74ade74e4fec1c2de11a"
+    },
+    {
+      "path": "bench/meaning_map.py",
+      "sha256": "1a28e10e956b794c7a5a9eb33aea1c45e4d4107e15201fdfbc6661233aa73b29"
+    },
+    {
+      "path": "experiments/2026-10-12-conjecture-shots/shot-b-reading/confirm.py",
+      "sha256": "1be06acdf6f7b209876f49fd0ac9e3241189c2a5feb1aa0bc35135ee77e618ec"
+    },
+    {
+      "path": "experiments/2026-10-12-conjecture-shots/REVIEW-RESPONSE.md",
+      "sha256": "2a996eda0ee1e8f37fd6abd53c256e3258c5f407ebdce0ae0c24b3ef43371db1"
+    }
+  ],
+  "components": {
+    "larger_official": {
+      "computable": true,
+      "score": 0.5,
+      "null_mean": 0.002784034034034034,
+      "null_sd": 0.07413814134215081,
+      "distance_sd": 6.706614934832156,
+      "p_one_sided": 0.001,
+      "draws": 999,
+      "alpha": 0.05,
+      "null_quantiles": {
+        "q025": -0.14453125,
+        "q50": 0.00390625,
+        "q95": 0.12314453124999991,
+        "q975": 0.1456054687499999
+      },
+      "null_min": -0.20703125,
+      "null_max": 0.197265625,
+      "pass": true
+    }
+  },
+  "primary": {
+    "computable": true,
+    "score": 6.706614934832156,
+    "null_mean": -1.2446944820622376e-17,
+    "null_sd": 0.9999999999999999,
+    "distance_sd": 6.706614934832157,
+    "p_one_sided": 0.001,
+    "draws": 999,
+    "alpha": 0.05,
+    "null_quantiles": {
+      "q025": -1.9870377293944754,
+      "q50": 0.015136823578930706,
+      "q95": 1.6234625664608564,
+      "q975": 1.926423189608148
+    },
+    "null_min": -2.830058593804331,
+    "null_max": 2.62323262284692,
+    "pass": true
+  },
+  "seed": 13122026,
+  "permutations": 999,
+  "alpha": 0.05,
+  "sample_sizes": {
+    "larger_official": {
+      "units": 1536,
+      "eligible_signs": 64,
+      "min_sign_units": 24
+    }
+  },
+  "reliability": {
+    "larger_official": {
+      "eligible_signs_both_halves": 64,
+      "units_by_half": [
+        743,
+        793
+      ],
+      "pearson": 0.9305369958152573,
+      "spearman": 0.8003205128205128,
+      "computable": true
+    }
+  },
+  "discovery_resplit_stability": {
+    "larger_official": {
+      "re_splits": 5,
+      "computable_half_contrasts": 10,
+      "mean": 0.5,
+      "sd": 0.0
+    }
+  },
+  "reliability_population": "supplied discovery data",
+  "influence": {
+    "larger_official": {
+      "criterion": "rank",
+      "pass": true
+    }
+  },
+  "pass": true,
+  "pass_rule": "All declared measures computable; joint within-band p <= alpha; every prediction uses rank or passes component leave-one-out"
+}

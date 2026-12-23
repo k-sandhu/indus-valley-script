@@ -1,0 +1,35 @@
+{
+  "statistic_families": [
+    "seal_legend_closing_structure",
+    "embedded_predecessor",
+    "restart_opening_pair",
+    "conditional_pair_switch",
+    "short_stroke_addition"
+  ],
+  "joint_credence_rule": "One update for X 002 Y as a dependent X attached to a self-standing Y, starting 0.25. P1 and P2 must both pass. Neither passes 0.05, only one passes 0.15, both pass 0.30, both plus P3 0.40, all four 0.45. P3 and P4 are nested diagnostics. No independent victories or separate increases. Failure of both primary directions kills this operational account on the present sample. Repeat on new verified material before promotion.",
+  "withhold_site": false,
+  "predictions": [
+    {
+      "statistic": "P1. Count matched 002 cases whose predecessor ends at least two discovery SEAL:S rows. Require at least two earlier and two later signs, omitting immediate predecessors 861, 817 and 820 for both cases and controls.",
+      "null": "Uniform case labels within exact length and marker position after assignment of a single position to each marker-free control. Condition on hit and case totals per stratum.",
+      "pass_rule": "Upper exact tail <= 0.05, at least four distinct successful preceding signs, and positive excess over conditional expectation after withdrawing credit for any one successful preceding sign across both arms."
+    },
+    {
+      "statistic": "P2. Count cases whose next two signs exactly open a discovery SEAL:S legend free of 002. Require at least one preceding and two following signs.",
+      "null": "Uniform case labels within length and slot with marker-free controls as in P1, without the three exclusions.",
+      "pass_rule": "Upper exact tail <= 0.05, at least four distinct successful opening pairs and positive excess after withdrawing credit for any one such pair in both arms."
+    },
+    {
+      "statistic": "P3. Same feature as P2. Include every eligible interior slot, including controls in texts bearing 002 elsewhere.",
+      "null": "At each sign, slot and length randomly pair the incoming and outgoing edges, preserving every adjacent pair at its observed slot and every text length. Test hits conditional on the first post-marker sign. Exact hypergeometric convolution across vertices.",
+      "pass_rule": "Same p and influence criteria as P2. Only interpret as evidence beyond immediate pairs when both primaries also pass."
+    },
+    {
+      "statistic": "P4. In single-marker X 002 k Y ... cases with X nonempty and k a plain short-stroke group of 3 to 8, sum log2 P(Y|k)/P(Y|k+2) using discovery marker-free counts. Y is one sign. This compares separate strokes with an additive reading.",
+      "null": "Shuffle Y 49,999 times within exactly two or at least three post-marker signs, fixing the marginal k and Y inventories. Seed 12132026. Include ties and the observed assignment.",
+      "pass_rule": "At least 12 cases and four Y types, positive bits, upper p <= 0.05, and centered excess stays positive after dropping any single follower's contribution. Interpret only after P1-P3 pass."
+    }
+  ],
+  "secondary": "Report unchanged rules after removing H-512 from discovery. Show P1 matched on binary log frequency bands, at >=20% terminal rate, and only for hosts never seen before 002 in discovery. Show P2 also on P1 subjects. Exact whole shorter expressions looked up in marker-free discovery are descriptive. No updates for these.",
+  "directions": "Catalogue right to left. Refer to PROTOCOL.md for the selection algorithm and conditional power. All prior exposures stay in force."
+}

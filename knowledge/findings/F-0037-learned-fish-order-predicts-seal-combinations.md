@@ -21,3 +21,5 @@ An order of seven fish-family codes learned on discovery agrees with more pairs 
 # Scope
 
 The source corpus had earlier fish and whole-corpus analyses. This is a frozen evaluation of the specified order on reserved rows, with historical exposure declared. The result measures ordering among graphic forms; it does not establish a language or meaning. A later independent-position comparison and a Mohenjo-daro exclusion are exploratory and appear separately in the report. Verification tier: submitted.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. Then 41 groups agree with the order, 7 oppose it and 2 tie, and the result holds. The rerun used texts already opened on 20 October, so it is no new confirmation.

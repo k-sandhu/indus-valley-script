@@ -1,0 +1,3 @@
+# Final chronology cross-check
+
+The accepted Petrie et al. (2016) supplementary Table S6 resolves another issue after run-v2. It identifies an intrusive Early Historic Vigna radiata assay in the Mature Harappan context 514 and a mixed intrusive Early Historic assay in the Early Harappan context 522. The strict paired test also excludes 514. Table S6 retains the two discordant assays for 410 and revises the younger limit of OxA-24733 from 2620 BCE in the thesis to 2491 BCE. The paired results continue to use 1900 BCE as the sensitivity threshold. Removing the whole 514 context is conservative because Table S6 dates the intrusive identified material only. The source's Early Harappan 522 remains in the inventory but does not contribute to the Mature/Late pair.

@@ -1,0 +1,19 @@
+# What we learned from the comparisons
+
+We began with an observed seven and a resemblance between two outlines. We looked for communities that could have passed sealing practices to one another. The [first plan](PLAN.md) distinguished the physical routes from the questions that readable texts could answer. We retained the [design digest](plan.sha256) and kept all new comparisons outside the earlier Indus confirmation sample.
+
+**An accounting comparison nearly hid the best example.** The first pass counted numerical signs. None appeared on the matched seals. The title on the scribe's seal spelled out four. We kept the original outcome and wrote a [separate search](followup.py) for this wording. To check whether dates could explain all the changing numbers, we matched account openings. That left twelve informative groups and five under the one-digit rule. One of them gave us the same scribe and three different sheep counts.
+
+**A geographic reading met a grammatical check.** We recorded two prior proposals involving the exact signs, then compared Seven Forts with Seven Rivers outside the books first consulted. The river expression survived. Several examples share wording, and the [case table](cases.json) has only one adjacent locative. We retained the distinction between a recurring expression and a geographic label. The name of a region in an Iranian text cannot by itself date the expression to an Indus seal.
+
+**The catalogue records combinations.** The first comparison of final words counted compound members. It could not tell us which impressions went together. A source check at Basarh exposed the separate combinations field. We saved a [second plan](PARTNERS.md) and [digest](partners.sha256) after seeing number 29. Our calculation uses the expected number of printed combinations in ten impressions. On review we extended the controls to named title holders. The best of these nearly equals the corporate example. A campaign to find the most connected seal could easily select a busy official.
+
+**Coverage still limits the reading.** No production place is recorded for the seventeen representatives. Their old period labels do not fix contemporaneity. We inspected the previous shots manifest and used the previously listed IDs for the metadata join. No new Indus sequence, independent sample or confirmation result entered the study. We would prioritize die-linked counterseals, intact contents and readable companion accounts over more numerical parallels.
+
+## Review and maintenance
+
+The [replay commands](SOURCES.md) reproduce the aggregate tables. [Additional checks](checks.json) compare the two repeated-legend groupings, verify the five-hymn result against sentence-level case records and independently recompute the Basarh expectations from the printed counts. A second read-only review in the same harness checked array lengths, the eligible name controls, shared verse wording and the limitations of the exact lemma search. It supplies no independent excavation or formal verification tier.
+
+We propose the following addition to the working model on merge. A numerical expression on a Harappan seal can identify the authority behind a transaction. A personal name and a territorial title can appear together, and a separate account can record the goods. [C-0026](../../knowledge/conjectures/C-0026-seven-authorities.md) puts that proposal at risk by distinguishing the principal from a delegate. [C-0027](../../knowledge/conjectures/C-0027-seven-rivers.md) predicts a place of origin instead. Look for the same issuer working from different places and different issuers working from the same place.
+
+The [source audit](SOURCES.md) records all additions to coverage. Keep the main register, generated navigation and shared exposure ledger with the maintainers. This package contributes no new raw edition and makes no change to any inscription.

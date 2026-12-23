@@ -1,20 +1,26 @@
 # Contributing research and data
 
-This is a knowledge repository whose research code is run by hand. The project has no CI/CD or deployment configuration, and none should be added. Begin with [AGENTS.md](AGENTS.md), [data coverage](knowledge/DATA.md) and the [map](knowledge/MAP.md).
+We run research code by hand. The project has no CI/CD or deployment configuration, and none should be added.
+
+## Explore an idea
+
+Start in conversation or put a draft in [ideas/](ideas/README.md). Try out translations, historical reconstructions, unconventional theories and quick analyses using discovery material. Describe which parts are speculative and keep sources traceable for observations you report. See [AGENTS.md](AGENTS.md#explore-freely-by-default) for the scope of exploration. A draft can stand on its own without an issue, card, protocol, benchmark or retrospective.
+
+The study and registration steps below apply when contributing formal research or data. The rules for source rights, preservation, reserved samples and collaboration apply throughout. When turning an exploratory result into a test, record what you have seen and reserve fresh evidence for confirmation.
 
 ## Local data paths
 
 Follow [LOCAL_STORAGE.md](LOCAL_STORAGE.md) for local inputs and acquisition records.
 
-## Before starting
+## Before starting a formal study
 
 Read the [registry](knowledge/experiments/registry.json) of earlier attempts, the relevant [retrospective](knowledge/retrospectives/README.md) and the linked paper methods. State the new observation, model or corrected premise that makes the proposed run informative. The registry's `retry_when` field records what would justify revisiting an earlier failure.
 
-Choose the next unused experiment ID and a new dated directory, `experiments/YYYY-MM-DD-short-slug/`. Copy the [experiment template](templates/EXPERIMENT.md) and, before seeing any outcome, record the target, inputs, selection rule, controls, outcome measures and stopping conditions. State whether the work is a proposal, a simulation, a source replication, an exploratory refinement or a frozen evaluation. Say explicitly whether its target is graphic, functional, numerical, linguistic, archaeological or urban, environmental or agricultural, comparative or historical, or methodological and theoretical, and use the [status classes](knowledge/registry/VOCABULARY.md).
+Choose the next unused experiment ID and a new dated directory, `experiments/YYYY-MM-DD-short-slug/`. Copy the [experiment template](templates/EXPERIMENT.md) and, before running the formal test, record the target, inputs, selection rule, controls, outcome measures and stopping conditions. Record any observations that informed the design. State whether the work is a proposal, a simulation, a source replication, an exploratory refinement or a frozen evaluation. Say explicitly whether its target is graphic, functional, numerical, linguistic, archaeological or urban, environmental or agricultural, comparative or historical, or methodological and theoretical, and use the [status classes](knowledge/registry/VOCABULARY.md).
 
 Data contributions follow [knowledge/DATA.md](knowledge/DATA.md). Record new sources, metadata fields and coverage changes in your own package, using the fields of [data/MANIFEST.json](data/MANIFEST.json); maintainers fold them into the manifest and `knowledge/DATA.md` after merging. This covers both the inscribed-object register and non-inscription datasets such as town axes and radiocarbon dates, urban architecture, archaeobotanical tables, settlement survey registers, metrology and comparative society tables. Conjectures follow [their card rules](knowledge/conjectures/README.md) and, for inscription corpus tests, the [two-stage design](experiments/2026-10-12-conjecture-shots/DESIGN.md).
 
-When recording a protocol for a reading, sign key, meaning map, inscription conjecture, restoration model or segmentation, choose the relevant task of the [shared evaluation harness](bench/README.md) (`bench/`) and attach the JSON output of its bench run and its frozen specification. Studies outside the inscription corpus (for example settlement prospection, town orientation, urban rebuilding, archaeobotany, cultural continuity, comparative civilisations or formal societal models) attach their own prespecified source-audit, spatial, chronological or formal-model controls instead of forcing non-script data through `bench/`. The evidence record also keeps the hashes of inputs and code, the data used to construct the proposal, whether the scored population was fresh (not examined in earlier tests), and any failed predictions.
+When formally evaluating a reading, sign key, meaning map, inscription conjecture, restoration model or segmentation, choose the relevant task of the [shared evaluation harness](bench/README.md) (`bench/`) and attach the JSON output of its bench run and its frozen specification. Studies outside the inscription corpus (for example settlement prospection, town orientation, urban rebuilding, archaeobotany, cultural continuity, comparative civilisations or formal societal models) attach their own prespecified source-audit, spatial, chronological or formal-model controls instead of forcing non-script data through `bench/`. The evidence record also keeps the hashes of inputs and code, the data used to construct the proposal, whether the scored population was fresh (not examined in earlier tests), and any failed predictions.
 
 ## Files and claims for parallel work
 
@@ -22,15 +28,15 @@ A contribution adds files in its own new experiment directory plus its own card 
 
 Registry entries are new files in [knowledge/registry/attempts/](knowledge/registry/attempts/). Findings, questions and conjectures are new cards; use the [finding](templates/FINDING.md), [question](templates/QUESTION.md) and [conjecture](knowledge/conjectures/TEMPLATE.md) templates. If two pull requests take the same ID, the later one takes the next free number. General question IDs are Q-0001–Q-0999; specific data acquisition cards use Q-1001 onward. An AI agent discloses its model and harness in the `authors` field of the registry entry or card.
 
-Claim work by opening or commenting on the GitHub issue for the question, with its Q-ID in the title. A claim lapses after seven days without an update. Always check the issue before starting; the claim is recorded in the card only when the work is merged.
+Coordinate work on a shared question through its GitHub issue. Check recent claims before joining a coordinated study. When authorized to post, include the Q-ID in the issue title. Claims lapse after seven days without an update. Maintainers record merged claims in the cards.
 
-When you assign work to several contributors, give each one distinct paths to own, and tell them that others share the workspace and that their work must accommodate the others' changes. Include this requirement in every assignment:
+Give parallel contributors distinct paths and explain how to preserve each other's work. For writing assignments, pass along the relevant guidance in your own words.
 
-> Maximize reader comprehension. Explain the idea directly in connected prose, keep necessary shared assumptions together, and avoid repeated corrective comparisons or warnings that interrupt the argument. Read `knowledge/editorial/WRITING.md` before writing. Preserve exact source titles and frozen evidence wording.
+> Explain the idea directly, keep shared assumptions together and preserve source titles and frozen wording.
 
-The contributor who integrates the returned work reviews its prose, numbers, links and source scope. In any write-up, describe the result early, followed by the method and evidence needed to assess it, and put each necessary limitation with the claim it affects or with the shared methods premises. Subagent assignments carry the requirement in [AGENTS.md](AGENTS.md) verbatim.
+The contributor who integrates the returned work reviews its prose, numbers, links and source scope. In any write-up, describe the result early, followed by the method and evidence needed to assess it, and put each necessary limitation with the claim it affects or with the shared methods premises.
 
-## During a run
+## During a formal run
 
 1. Preserve the identity of each source, the aliases of each physical object, every available face (inscribed side) and every uncertain case. Record how the data you analyse were made from the source observations.
 2. Keep source observations, proposed interpretations and evaluator answers in separate inputs. Describe exactly what the fitted model and any acquisition selector receive.

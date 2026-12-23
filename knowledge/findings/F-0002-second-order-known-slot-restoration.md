@@ -23,3 +23,5 @@ In 8,009 tests each hiding one sign of an intact text, a second-order model (eac
 # Scope
 
 Each test (a known-slot mask) tells the model where the gap is and that one sign is missing. Copies of one object and repeated texts stayed in the same fold, and tuning used training folds only. Restoring signs lost to real damage needs further observations.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The advantage is 2.63 percentage points, against the recorded 2.68, and the result holds. Its size depends on how the texts are divided into folds: over 12 divisions it ran from 1.5 to 2.8 points, with a mean of 2.1.

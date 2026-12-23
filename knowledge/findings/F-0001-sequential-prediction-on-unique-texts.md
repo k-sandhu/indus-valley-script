@@ -23,3 +23,5 @@ Knowing the previous sign improved prediction of held-out texts by 0.848 bits pe
 # Scope
 
 Records of one physical object were kept together in cross-validation. The chance comparison shuffled signs among texts of equal length, site and type, keeping positions and creating no duplicate texts, and refitted everything for each shuffle. This measures order in the selected transcriptions; dates follow UTC in the original work log.
+
+On 22 December 2026 we [repeated this with doubtful signs left out](../../experiments/2026-12-22-masked-sequence-rerun/REPORT.md): the 359 signs on 957 seals that a blind photograph check had rejected or left open. The gain is 0.840 bits and the result holds. Leaving out the same number of random signs gives 0.811 to 0.839.

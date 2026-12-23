@@ -5,4 +5,4 @@ description: "Use when selecting and claiming an open research or metadata quest
 
 # Pick task
 
-Run `python tools/kb.py next`, using area, data-access and difficulty filters. Read the card, its sources and prior attempts. Follow [CONTRIBUTING.md](../../../CONTRIBUTING.md) to claim through the question’s issue, with its Q-ID in the title; check recent updates because merged card claims can lag the issue. Work in distinct owned files.
+For [exploration](../../../AGENTS.md#explore-freely-by-default), follow the question directly. To choose a shared task, run `python tools/kb.py next` and read the relevant card and sources. Check for recent claims on the question's issue. When authorized to post, follow [CONTRIBUTING.md](../../../CONTRIBUTING.md) to coordinate work. Use distinct files.
